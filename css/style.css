@@ -10,8 +10,7 @@
 body
     {
     background-color: #3E5231; /* fallback background color in case gradient and image dont work */
-    background: linear-gradient(180deg,rgba(133, 181, 107, .1) 0%, rgba(62, 82, 49, 1) 100%);
-    background-image: url('https://upload.wikimedia.org/wikipedia/en/0/08/Nova_Library_West.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original');
+    background: linear-gradient(180deg,rgba(133, 181, 107, .1) 0%, rgba(62, 82, 49, 1) 100%), url('https://upload.wikimedia.org/wikipedia/en/0/08/Nova_Library_West.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original');
     background-attachment: fixed;
     background-repeat: no-repeat;
     color: #EEEEEE;
