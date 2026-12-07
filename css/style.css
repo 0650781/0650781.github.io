@@ -24,6 +24,7 @@ main
     filter: drop-shadow(8px 8px 0px #000000);
     width: 100%;
     background-color: #60635E;
+    opacity: 90%;
 }
 
 h1, h2, h3, h4, h5, h6
